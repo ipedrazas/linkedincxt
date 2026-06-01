@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>LinkedIn Action Blocker</title>
+  </head>
+  <body>
+    <header>
+      <h1>LinkedIn Action Blocker</h1>
+      <label class="master">
+        <input type="checkbox" id="master" />
+        <span>Enabled</span>
+      </label>
+    </header>
+
+    <p class="hint">Toggle which actions are disabled on LinkedIn.</p>
+
+    <ul id="list">
+      <li>
+        <span class="name">Create post</span>
+        <label class="switch"><input type="checkbox" data-block="post" /><span class="slider"></span></label>
+      </li>
+      <li>
+        <span class="name">Connect / Invite</span>
+        <label class="switch"><input type="checkbox" data-block="connect" /><span class="slider"></span></label>
+      </li>
+      <li>
+        <span class="name">Comment</span>
+        <label class="switch"><input type="checkbox" data-block="comment" /><span class="slider"></span></label>
+      </li>
+      <li>
+        <span class="name">Like / React</span>
+        <label class="switch"><input type="checkbox" data-block="like" /><span class="slider"></span></label>
+      </li>
+      <li>
+        <span class="name">Repost</span>
+        <label class="switch"><input type="checkbox" data-block="repost" /><span class="slider"></span></label>
+      </li>
+      <li>
+        <span class="name">Message</span>
+        <label class="switch"><input type="checkbox" data-block="message" /><span class="slider"></span></label>
+      </li>
+    </ul>
+
+    <footer>
+      <span id="status"></span>
+      <small>Reload LinkedIn tabs if changes don't show.</small>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
